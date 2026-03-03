@@ -6,8 +6,17 @@ let myName: string = "Ripon;";
 let age: number = 30;
 let isStudent: boolean = true;
 
+
+
+
+
 // array
 let hobbies: string[] = ["Reading", "Traveling", "Cooking"];
+
+
+
+
+
 
 //!object
 let person: { name: string; age: number } = {
@@ -29,18 +38,13 @@ let y: undefined = undefined;
 let z: null = null;
 // javaScript
 
-function add(a, b) {
-  return a + b;
-}
 
-add(5, "10");
-// Output: "510" ❌ (string concatenation)
 
-function addTwo(a: number, b: number): number {
-  return a + b;
-}
-add(5, 10);
-// Output: 15 ✅ (number addition)
+
+
+
+
+
 
 //! Tuple হলো এমন একটি fixed-length array, যেখানে:
 let myTuple: [string, number] = ["Ripon", 30];
@@ -67,6 +71,10 @@ user = ["Alice", 30, true];
 // Tuple declare করা হয়েছে 2 element এর জন্য
 // তুমি 3টা দিচ্ছো
 // Tuple strict length maintain করে।
+
+
+
+
 
 //!Literal Types
 // Literal Types মানে একটি variable এর value একটি নির্দিষ্ট literal value হতে হবে।
@@ -126,6 +134,11 @@ type Response = {
 // - Fixed set of allowed values (status, roles, permissions)
 // - Prevent typos and invalid values
 // - Enhance code readability and maintainability
+
+
+
+
+
 
 
 
